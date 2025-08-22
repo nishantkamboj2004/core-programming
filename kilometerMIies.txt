@@ -1,8 +1,0 @@
-public class Main{
-    public static void main(String[] args){
-    double kilometer=10.8;
-    double milesperkilometer=1.6;
-    double distance=kilometer*milesperkilometer;
-    System.out.println("The distance"+kilometer+"in the miles"+distance);
-    }
-}
