@@ -1,0 +1,10 @@
+public class age calculator
+    public static void main(String[] args) {
+       int birthyear = 2000;
+	   int current = 2024;
+	   
+	   int age = birthyear - current year;
+       
+	   System.out.println("the age is =" +age );
+    }
+}

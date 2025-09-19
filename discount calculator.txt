@@ -1,0 +1,14 @@
+public class discountcalculator{
+  public static void main(String[]args){
+     Scanner sc = new Scanner(System.in);
+	 
+	 System.out.println("enter the fees" );
+	 int fee = sc.newInt();
+	 
+	 SyStem.out.println("enter the amount");
+	 int discount = sc.nextInt();
+	 
+	 int final_amount = fee - discount;
+	 System.out.println("the final amount is"+final_amount);
+  }
+}

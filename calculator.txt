@@ -1,0 +1,18 @@
+java.util.*;
+public class calculator{
+  public static void main(String[]args){
+		Scanner sc = new Scanner(System.in);
+		
+		double first = sc.nextDouble();
+		
+		double second = sc.nextDouble();
+		
+		double addition = first +second;
+		double subtraction = first - second;
+		double multiplication = first * second;
+		double division = first / second;
+		
+	     System.out.println("the addition of first and second no is "+addition + subtraction + multiplication +division);
+  
+  }
+}

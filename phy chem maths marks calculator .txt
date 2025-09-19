@@ -1,0 +1,11 @@
+   public class main percentage{
+   public static void main(string[]args){
+		int phy = 94;
+		int chem = 95;
+		int maths = 96;
+		
+		int percent = (phy + chem +math)/300*100
+		
+		System.out.println("the percentage is "+ percent);
+    }
+   }
